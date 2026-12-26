@@ -1,0 +1,6 @@
+node_modules/
+*.log
+echelle.py
+finir.py
+planche.py
+sheet.py
